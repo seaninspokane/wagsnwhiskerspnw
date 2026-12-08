@@ -34,4 +34,6 @@ resource "azurerm_linux_web_app" "webapp" {
   service_plan_id     = azurerm_service_plan.app_plan.id
 
   https_only = true
+
+  site_config {}
 }
